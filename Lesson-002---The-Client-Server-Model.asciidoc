@@ -2,7 +2,7 @@
 
 The client-server model is a distributed application structure that partitions tasks or workloads between the providers of a resource or service, called servers, and service requesters, called clients. Often clients and servers communicate over a computer network on separate hardware, but both client and server may reside in the same system. A server host runs one or more server programs, which share their resources with clients. A client usually does not share any of its resources, but it requests content or service from a server. Clients, therefore, initiate communication sessions with servers, which await incoming requests. Examples of computer applications that use the client-server model are email, network printing, and the World Wide Web.
 
-Originally JavaScript was made to run on the client-side, in the Web Browser, embedded in the HTML code. The HTTP protocol, used by all Web Browsers and Web Servers, does not permit a persistent communication. The process can be resumed as:
+Originally JavaScript was made to run on the client-side, in the Web Browser, embedded in the HTML code. The HTTP protocol, used by all Web Browsers and Web Servers, does not permit persistent communication. The process can be resumed as:
 
 ----
 Client                     Server
@@ -51,11 +51,12 @@ Run this server
 $ node server.js
 ----
 
-Now open the URL HTTP://127.0.0.1:3000?var1=something&name=<your_name_here> (use your name)
+Now open the URL http://127.0.0.1:3000?var1=foo&var2=bar
+The browser will show the _Hello World!_ message
 
+If you use a URL with the var _name_ it will show it
 
+http://127.0.0.1:3000?var1=foo&var2=bar&name=your_name_here
 
-
-
-=== The POST method
+In the next lesson, we will present the POST method.
 
