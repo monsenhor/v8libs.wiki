@@ -58,6 +58,9 @@ $ http-server
 
 Open your browser to navigate to your page served by Node.js.
 
+== Video
 
- 
-                                                          133,1         45%
+This is a video showing how to do it. Enjoy!
+
+https://github.com/monsenhor/v8libs/blob/main/videos/hello.mp4
+
