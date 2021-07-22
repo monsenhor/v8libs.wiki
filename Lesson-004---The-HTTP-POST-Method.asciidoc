@@ -76,3 +76,5 @@ $ node server.js
 ----
 
 Now open the URL http://127.0.0.1:3000, and fill the form.
+
+This example can be seen at https://github.com/monsenhor/v8libs/tree/main/post_request[post request example]
