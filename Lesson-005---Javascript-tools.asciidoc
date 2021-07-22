@@ -1,0 +1,16 @@
+= Javascript tools
+
+. Every major web browser has built-in web development tools, including a JavaScript debugger.
+. Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
+. Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.[95][96]
+. Many text editors have syntax highlighting support for JavaScript code.
+
+== Package Manager
+
+== Building Tools
+
+== Lint, Code analysis
+
+== Profiling Tools
+
+== 
