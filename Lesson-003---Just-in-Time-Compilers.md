@@ -6,13 +6,13 @@ Computers are machines capable of processing lists of data and instructions. The
 
 A **Turing machine** is a mathematical model of computation that defines an abstract machine that manipulates symbols on a strip of tape according to a table of rules. Despite the model's simplicity, given any computer algorithm, a Turing machine capable of simulating that algorithm's logic can be constructed.
 
-![Turing Machine](turing_machine.png)
+![Turing Machine](https://raw.githubusercontent.com/monsenhor/v8libs/main/images/touring-machine.png)
 
 Each process the CPU is able to accomplish may be considered a kind of Turing Machine, implemented in binary code, or machine code. The first computers were constructed as electronic circuits, using vacuum tubes, magnetic spring memories, transistors, and magnetic tapes. Since the 1970s these circuits evolved from integrated circuits and magnetic discs to the current state-of-the-art board computers with solid-state memory. The future heads us to quantum computing technology.
 
 ## Computer Execution
 
-Execution in computer and software engineering is the process by which a computer or virtual machine reads and acts on the instructions of a computer program. Each instruction of a program is a description of a particular action which must be carried out, in order for a specific problem to be solved. As the executing machine follows the instructions, specific effects are produced in accordance with the semantics of those instructions.
+Execution in computer and software engineering is the process by which a computer or virtual machine reads and acts on the instructions of a computer program. Each instruction of a program is a description of a particular action that must be carried out, in order for a specific problem to be solved. As the executing machine follows the instructions, specific effects are produced in accordance with the semantics of those instructions.
 
 Programs for a computer may be executed in a batch process without human interaction or a user may type commands in an interactive session of an interpreter. In this case, the "commands" are simply program instructions, whose execution is chained together.
 
