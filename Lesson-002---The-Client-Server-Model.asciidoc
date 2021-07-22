@@ -58,5 +58,7 @@ If you use a URL with the var _name_ it will show it
 
 http://127.0.0.1:3000?var1=foo&var2=bar&name=your_name_here
 
+This example can be seen at https://github.com/monsenhor/v8libs/tree/main/get_request[get request example]
+
 In the next lesson, we will present the POST method.
 
