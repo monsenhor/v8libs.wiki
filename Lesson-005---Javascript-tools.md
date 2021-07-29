@@ -19,7 +19,7 @@ To do so, it provides a generator ecosystem. A generator is basically a plugin t
 
 A good tool, used by almost every web designer is **CodePen**. You will find thousands of project starters, prototypes, and examples there. Similar tools are **CodeSandbox**, **Expo**, and **Stackblitz**.
 
-Frameworks like **React**, **Bootstrap**, and **Angular** also offer prototype tools. 
+Frameworks like **Vue**, **React**, **Bootstrap**, and **Angular** also offer prototype tools. 
 
 ## Source Code Management (SCM)
 
