@@ -95,7 +95,3 @@ npm and yarn are also building tools. To use npm as a build tool, you’ll need 
   }
 }
 ```
-
-## Bibliography
-
-https://www.freecodecamp.org/news/javascript-package-managers-101-9afd926add0a/
