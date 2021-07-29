@@ -1,11 +1,19 @@
 = Javascript tools
 
-Beyond methodologies, language syntax, modeling, etc, the process of developing a piece of software demands the use of tools, specifically used to automate or facilitate code writing, linting, profiling, and assure coding best practices.
+Beyond methodologies, language syntax, modeling, etc, the process of developing a piece of software demands the use of tools, specifically used to secure, automate, and facilitate code writing, linting, profiling, and assure coding best practices.
 
+. Maintaining repositories and project versions with a Source Code Management like Git.
 . Every major web browser has built-in web development tools, including a JavaScript debugger.
 . Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
 . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
 . Many text editors have syntax highlighting support for JavaScript code.
+
+== Source Code Management (SCM)
+
+Currently, Git is the most used SCM. We strongly recommend using it. GitHub and Gitlab are complete Agile and DevOps tools as well.
+Using an SCM is important not only for having a place where users may download the project but also as a control tool, allowing the developers to roll back to previous versions, realize work metrics, allow quick releases, small commits, and perform test automation, continuous integration, and continuous deployment.
+
+Other notable SCMs, without all features found in Git, are CVS and Subversion.
 
 == Package Manager
 
