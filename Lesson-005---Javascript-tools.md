@@ -1,25 +1,25 @@
-= Javascript tools
+# Javascript tools
 
 Beyond methodologies, language syntax, modeling, etc, the process of developing a piece of software demands the use of tools, specifically used to secure, automate, and facilitate code writing, linting, profiling, and assure coding best practices.
 
-. Agile demands having a functional product in less than 2 weeks. Use a prototype, bootstrapped in some framework. 
-. Maintaining repositories and project versions with a Source Code Management like Git.
-. Every major web browser has built-in web development tools, including a JavaScript debugger.
-. Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
-. Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
-. Many text editors have syntax highlighting support for JavaScript code.
+1. . Agile demands having a functional product in less than 2 weeks. Use a prototype, bootstrapped in some framework. 
+1. . Maintaining repositories and project versions with a Source Code Management like Git.
+1. . Every major web browser has built-in web development tools, including a JavaScript debugger.
+1. . Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
+1. . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
+1. . Many text editors have syntax highlighting support for JavaScript code.
 
 
-== Prototyping, Bootstraps, and Frameworks
+## Prototyping, Bootstraps, and Frameworks
 
-== Source Code Management (SCM)
+## Source Code Management (SCM)
 
 Currently, Git is the most used SCM. We strongly recommend using it. GitHub and Gitlab are complete Agile and DevOps tools as well.
 Using an SCM is important not only for having a place where users may download the project but also as a control tool, allowing the developers to roll back to previous versions, realize work metrics, allow quick releases, small commits, and perform test automation, continuous integration, and continuous deployment.
 
 Other notable SCMs, without all features found in Git, are CVS and Subversion.
 
-== Package Manager
+## Package Manager
 
 JavaScript has two main package managers in the use nowadays: __npm__ and __yarn__.
 
@@ -29,57 +29,48 @@ _Package Manager_ is a piece of software to manage the dependencies (external co
 
 Most package managers juggle the following pieces of your project:
 
-. The Code
+1. The Code
 It's the code in your project, normally hosted in some repository, like Git.
 
-. The Manifest file
+1. The Manifest file
 In JavaScript, it is the _package.json_ file, containing the dependencies and other metadata for your project.
 
-. The lock file
+1. The lock file
 This file is written automatically by the package manager, containing information needed to reproduce the dependency tree, like dependencies URL, and correct versions.
 
 Yarn uses a lock file, while npm doesn’t. It may head to problems if you mix using different package managers in the development. It's a best practice using always the same tool, otherwise, some extra care must be taken.
 
-. The libraries (dependencies)
+1. The libraries (dependencies)
 The dependencies, also named libraries, or modules, are external code your project needs to perform. These pieces of code may change over time so it's important to define precisely what version your project uses. It's not a good practice changing the dependencies code. If you need to do it, talk to the dependency project developers, or in the worst-case scenario, make a fork.
 
-== Lint, Code analysis
+### npm example:
 
-== Profiling Tools
+[![asciicast](https://asciinema.org/a/Ny3f3WoMPxWnaGTyiGCKb0GEK.svg)](https://asciinema.org/a/Ny3f3WoMPxWnaGTyiGCKb0GEK?speed=4&cols=85)
 
-== Building Tools
+### yarn example
+[![asciicast](https://asciinema.org/a/jXwSMlmzq4QCwZ5HGUjmxJjlg.svg)](https://asciinema.org/a/jXwSMlmzq4QCwZ5HGUjmxJjlg?speed=4&cols=85)
 
 
-=== Webpack
+## Lint, Code analysis
+
+## Profiling Tools
+
+## Building Tools
+
+
+### Webpack
 __Webpack__ is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser. Besides, it is also capable of transforming, bundling, or packaging just about any resource or asset. Furthermore,  It is made primarily for JavaScript. Although, it can transform front-end assets such as HTML, CSS, and images if the corresponding loaders are included. Moreover, webpack takes modules with dependencies and generates static assets representing those modules.
 
-=== Grunt
+### Grunt
 The single best aspect of Grunt is its ease of use. It enables programmers to develop build flows using JavaScript almost effortlessly. All that’s required is searching for the appropriate plugin, reading its documentation, and then installing and configuring it. This ease of use means that members of large development teams, who are often of varying skill levels, don’t have any trouble tweaking the build flow to meet the latest needs of the project. The team doesn’t need to be fluent in Node either, they need to add properties to the configuration object, and task names to the different arrays that make up the build flow.
 
-=== Gulp
+### Gulp
 Gulp is similar to Grunt in that it relies on plugins and it’s cross-platform, supporting Windows users as well. Gulp is a code-driven build tool, in contrast with Grunt’s declarative approach to task definition, making your task definitions a bit easier to read. Gulp is also similar to npm run in that it uses Node streams to read files and pipe data through functions that transform it into output that will end up being written to disk. This means that Gulp doesn’t have the disk-intensive I/O issues that you may observe in using Grunt. It’s also faster than Grunt for the same reason, less time spent in I/O.
 
-=== npm
+### npm
 npm is also a build tool. In order to use npm as a build tool, you’ll need a package.json file and npm itself. Defining tasks for npm is as easy as adding properties to a scripts object in your package manifest. The name of the property will be used as the task name, and the value will be the command you want to execute. The example shown below uses the JSHint command-line interface to run a linter through our JavaScript files and check for errors. You can run any shell command that you need.
 
 
-[source, json]
-----
-{
-  "scripts": {
-    "lint": "jshint . --exclude node_modules",
-    "unit": "tape test/*",
-    "test": "npm run lint && npm run unit"
-  },
-  "devDependencies": {
-    "jshint": "^2.5.1",
-    "tape": "~2.10.2"
-  }
-}
-----
-
-
-
-== Bibliography
+## Bibliography
 
 https://www.freecodecamp.org/news/javascript-package-managers-101-9afd926add0a/
