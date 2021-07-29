@@ -1,16 +1,45 @@
 = Javascript tools
 
+Beyond methodologies, language syntax, modeling, etc, the process of developing a piece of software demands the use of tools, specifically used to automate or facilitate code writing, linting, profiling, and assure coding best practices.
+
 . Every major web browser has built-in web development tools, including a JavaScript debugger.
 . Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
-. Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.[95][96]
+. Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
 . Many text editors have syntax highlighting support for JavaScript code.
 
 == Package Manager
 
+JavaScript has two main package managers in the use nowadays: __npm__ and __yarn__.
+
+A __package__ is a reusable piece of software downloadable from a global registry into a developer’s local environment. Each package can depend on other packages. Normally a package Manager has the ability to solve these dependencies.
+
+_Package Manager_ is a piece of software to manage the dependencies (external code written) that your project uses as libraries.
+
+Most package managers juggle the following pieces of your project:
+
+. The Code
+It's the code in your project, normally hosted in some repository, like Git.
+
+. The Manifest file
+In JavaScript, it is the _package.json_ file, containing the dependencies and other metadata for your project.
+
+. The lock file
+This file is written automatically by the package manager, containing information needed to reproduce the dependency tree, like dependencies URL, and correct versions.
+
+Yarn uses a lock file, while npm doesn’t. It may head to problems if you mix using different package managers in the development. It's a best practice using always the same tool, otherwise, some extra care must be taken.
+
+. The libraries (dependencies)
+The dependencies, also named libraries, or modules, are external code your project needs to perform. These pieces of code may change over time so it's important to define precisely what version your project uses. It's not a good practice changing the dependencies code. If you need to do it, talk to the dependency project developers, or in the worst-case scenario, make a fork.
+
 == Building Tools
+
 
 == Lint, Code analysis
 
 == Profiling Tools
 
-== 
+== Building Tools
+
+== Bibliography
+
+https://www.freecodecamp.org/news/javascript-package-managers-101-9afd926add0a/
