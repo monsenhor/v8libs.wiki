@@ -10,7 +10,16 @@ Beyond methodologies, language syntax, modeling, etc, the process of developing 
 1. . Many text editors have syntax highlighting support for JavaScript code.
 
 
-## Prototyping, Bootstraps, and Frameworks
+## Scaffolding, Bootstraps, and Frameworks
+Agile, Extreme Programming(XP), and modern mindsets demand delivering a prototype quickly. It's really important to use frameworks and quick generators for your first prototype.
+
+**Yeoman** helps you to kickstart new projects, prescribing best practices and tools to help you stay productive.
+
+To do so, we provide a generator ecosystem. A generator is basically a plugin that can be run with the _yo_ command to scaffold complete projects or useful parts.
+
+A good tool, used by almost every web designer is **CodePen**. You will find thousands of project starters, prototypes, and examples there. Similar tools are **CodeSandbox**, **Expo**, and **Stackblitz**.
+
+Frameworks like **React**, **Bootstrap**, and **Angular** also offer prototype tools. 
 
 ## Source Code Management (SCM)
 
