@@ -40,14 +40,17 @@ This file is written automatically by the package manager, containing informatio
 
 Yarn uses a lock file, while npm doesn’t. It may head to problems if you mix using different package managers in the development. It's a best practice using always the same tool, otherwise, some extra care must be taken.
 
-1. The libraries (dependencies)
+4. The libraries (dependencies)
 The dependencies, also named libraries, or modules, are external code your project needs to perform. These pieces of code may change over time so it's important to define precisely what version your project uses. It's not a good practice changing the dependencies code. If you need to do it, talk to the dependency project developers, or in the worst-case scenario, make a fork.
 
 ### npm example:
+To initialize a new package with npm, create a new directory, go inside the directory, and run npm init.
 
 [![asciicast](https://asciinema.org/a/Ny3f3WoMPxWnaGTyiGCKb0GEK.svg)](https://asciinema.org/a/Ny3f3WoMPxWnaGTyiGCKb0GEK?speed=4&cols=85)
 
 ### yarn example
+To initialize a new package with yarn, create a new directory, go inside the directory, and run npm init.
+
 [![asciicast](https://asciinema.org/a/jXwSMlmzq4QCwZ5HGUjmxJjlg.svg)](https://asciinema.org/a/jXwSMlmzq4QCwZ5HGUjmxJjlg?speed=4&cols=85)
 
 
@@ -56,7 +59,7 @@ The dependencies, also named libraries, or modules, are external code your proje
 ## Profiling Tools
 
 ## Building Tools
-
+Its common javascript code has to be built before you can use it, like bundling the project in one single file to be loaded in the browser, compressing it, or pre-processing from related languages, for example, typescript. The building tool also may automate tests, create distributions, etc.
 
 ### Webpack
 __Webpack__ is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser. Besides, it is also capable of transforming, bundling, or packaging just about any resource or asset. Furthermore,  It is made primarily for JavaScript. Although, it can transform front-end assets such as HTML, CSS, and images if the corresponding loaders are included. Moreover, webpack takes modules with dependencies and generates static assets representing those modules.
@@ -67,9 +70,22 @@ The single best aspect of Grunt is its ease of use. It enables programmers to de
 ### Gulp
 Gulp is similar to Grunt in that it relies on plugins and it’s cross-platform, supporting Windows users as well. Gulp is a code-driven build tool, in contrast with Grunt’s declarative approach to task definition, making your task definitions a bit easier to read. Gulp is also similar to npm run in that it uses Node streams to read files and pipe data through functions that transform it into output that will end up being written to disk. This means that Gulp doesn’t have the disk-intensive I/O issues that you may observe in using Grunt. It’s also faster than Grunt for the same reason, less time spent in I/O.
 
-### npm
-npm is also a build tool. In order to use npm as a build tool, you’ll need a package.json file and npm itself. Defining tasks for npm is as easy as adding properties to a scripts object in your package manifest. The name of the property will be used as the task name, and the value will be the command you want to execute. The example shown below uses the JSHint command-line interface to run a linter through our JavaScript files and check for errors. You can run any shell command that you need.
+### npm, yarn
+npm and yarn are also a build tool. In order to use npm as a build tool, you’ll need a package.json file and npm itself. Defining tasks for npm is as easy as adding properties to a scripts object in your package manifest. The name of the property will be used as the task name, and the value will be the command you want to execute. The example shown below uses the JSHint command-line interface to run a linter through our JavaScript files and check for errors. You can run any shell command that you need.
 
+```json
+{
+  "scripts": {
+    "lint": "jshint . --exclude node_modules",
+    "unit": "tape test/*",
+    "test": "npm run lint && npm run unit"
+  },
+  "devDependencies": {
+    "jshint": "^2.5.1",
+    "tape": "~2.10.2"
+  }
+}
+```
 
 ## Bibliography
 
