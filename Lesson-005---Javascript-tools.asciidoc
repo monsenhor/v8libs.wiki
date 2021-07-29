@@ -2,11 +2,44 @@
 
 Beyond methodologies, language syntax, modeling, etc, the process of developing a piece of software demands the use of tools, specifically used to secure, automate, and facilitate code writing, linting, profiling, and assure coding best practices.
 
+. Agile demands having a functional product in less than 2 weeks. Use a prototype, bootstrapped in some framework. 
 . Maintaining repositories and project versions with a Source Code Management like Git.
 . Every major web browser has built-in web development tools, including a JavaScript debugger.
 . Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
 . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
 . Many text editors have syntax highlighting support for JavaScript code.
+
+
+== Prototyping, Bootstraps, and Frameworks
+
+=== Webpack
+__Webpack__ is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser. Besides, it is also capable of transforming, bundling, or packaging just about any resource or asset. Furthermore,  It is made primarily for JavaScript. Although, it can transform front-end assets such as HTML, CSS, and images if the corresponding loaders are included. Moreover, webpack takes modules with dependencies and generates static assets representing those modules.
+
+=== Grunt
+The single best aspect of Grunt is its ease of use. It enables programmers to develop build flows using JavaScript almost effortlessly. All that’s required is searching for the appropriate plugin, reading its documentation, and then installing and configuring it. This ease of use means that members of large development teams, who are often of varying skill levels, don’t have any trouble tweaking the build flow to meet the latest needs of the project. The team doesn’t need to be fluent in Node either, they need to add properties to the configuration object, and task names to the different arrays that make up the build flow.
+
+=== Gulp
+Gulp is similar to Grunt in that it relies on plugins and it’s cross-platform, supporting Windows users as well. Gulp is a code-driven build tool, in contrast with Grunt’s declarative approach to task definition, making your task definitions a bit easier to read. Gulp is also similar to npm run in that it uses Node streams to read files and pipe data through functions that transform it into output that will end up being written to disk. This means that Gulp doesn’t have the disk-intensive I/O issues that you may observe in using Grunt. It’s also faster than Grunt for the same reason, less time spent in I/O.
+
+=== npm
+npm is also a build tool. In order to use npm as a build tool, you’ll need a package.json file and npm itself. Defining tasks for npm is as easy as adding properties to a scripts object in your package manifest. The name of the property will be used as the task name, and the value will be the command you want to execute. The example shown below uses the JSHint command-line interface to run a linter through our JavaScript files and check for errors. You can run any shell command that you need.
+
+
+[source, json]
+----
+{
+  "scripts": {
+    "lint": "jshint . --exclude node_modules",
+    "unit": "tape test/*",
+    "test": "npm run lint && npm run unit"
+  },
+  "devDependencies": {
+    "jshint": "^2.5.1",
+    "tape": "~2.10.2"
+  }
+}
+----
+
 
 == Source Code Management (SCM)
 
@@ -38,9 +71,6 @@ Yarn uses a lock file, while npm doesn’t. It may head to problems if you mix u
 
 . The libraries (dependencies)
 The dependencies, also named libraries, or modules, are external code your project needs to perform. These pieces of code may change over time so it's important to define precisely what version your project uses. It's not a good practice changing the dependencies code. If you need to do it, talk to the dependency project developers, or in the worst-case scenario, make a fork.
-
-== Building Tools
-
 
 == Lint, Code analysis
 
