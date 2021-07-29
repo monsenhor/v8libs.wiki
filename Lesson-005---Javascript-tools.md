@@ -15,7 +15,7 @@ Agile, Extreme Programming(XP), and modern mindsets demand delivering a prototyp
 
 **Yeoman** helps you to kickstart new projects, prescribing best practices and tools to help you stay productive.
 
-To do so, we provide a generator ecosystem. A generator is basically a plugin that can be run with the _yo_ command to scaffold complete projects or useful parts.
+To do so, it provides a generator ecosystem. A generator is basically a plugin that can be run with the _yo_ command to scaffold complete projects or useful parts.
 
 A good tool, used by almost every web designer is **CodePen**. You will find thousands of project starters, prototypes, and examples there. Similar tools are **CodeSandbox**, **Expo**, and **Stackblitz**.
 
@@ -80,7 +80,7 @@ The single best aspect of Grunt is its ease of use. It enables programmers to de
 Gulp is similar to Grunt in that it relies on plugins and it’s cross-platform, supporting Windows users as well. Gulp is a code-driven build tool, in contrast with Grunt’s declarative approach to task definition, making your task definitions a bit easier to read. Gulp is also similar to npm run in that it uses Node streams to read files and pipe data through functions that transform it into output that will end up being written to disk. This means that Gulp doesn’t have the disk-intensive I/O issues that you may observe in using Grunt. It’s also faster than Grunt for the same reason, less time spent in I/O.
 
 ### npm, yarn
-npm and yarn are also a build tool. In order to use npm as a build tool, you’ll need a package.json file and npm itself. Defining tasks for npm is as easy as adding properties to a scripts object in your package manifest. The name of the property will be used as the task name, and the value will be the command you want to execute. The example shown below uses the JSHint command-line interface to run a linter through our JavaScript files and check for errors. You can run any shell command that you need.
+npm and yarn are also building tools. To use npm as a build tool, you’ll need a package.json file and npm itself. Defining tasks for npm is as easy as adding properties to a scripts object in your package manifest. The name of the property will be used as the task name, and the value will be the command you want to execute. The example shown below uses the JSHint command-line interface to run a linter through our JavaScript files and check for errors. You can run any shell command that you need.
 
 ```json
 {
