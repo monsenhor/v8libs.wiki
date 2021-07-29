@@ -5,7 +5,7 @@ Beyond methodologies, language syntax, modeling, etc, the process of developing 
 1. . Agile demands having a functional product in less than 2 weeks. Use a prototype, bootstrapped in some framework. 
 1. . Maintaining repositories and project versions with a Source Code Management like Git.
 1. . Every major web browser has built-in web development tools, including a JavaScript debugger.
-1. . Static program analysis tools, such as ESLint and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
+1. . Static program analysis tools, such as ESLint, JSHint, and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
 1. . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
 1. . Many text editors have syntax highlighting support for JavaScript code.
 
@@ -65,7 +65,22 @@ To initialize a new package with yarn, create a new directory, go inside the dir
 
 ## Lint, Code analysis
 
+JSLint is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. It is provided primarily as a browser-based web application accessible through the domain jslint.com, but there are also command-line adaptations
+
+JSHint is a community-driven tool that detects errors and potential problems in JavaScript code. Since JSHint is so flexible, you can easily adjust it in the environment you expect your code to execute. JSHint is publicly available and will always stay this way.
+
+### jshint example
+
+[![asciicast](https://asciinema.org/a/YPdmhKZapB3GgrQp5cFXhcpyq.svg)](https://asciinema.org/a/YPdmhKZapB3GgrQp5cFXhcpyq)
+
+
 ## Profiling Tools
+
+Benchmark.js is a benchmarking library that supports high-resolution timers & returns statistically significant results.
+
+JSBench.me is a JavaScript performance benchmarking playground based on Benchmark.js and influenced by JSPerf.
+
+To understand how to optimize codes for the V8 Machine, you will need a profiling tool.
 
 ## Building Tools
 Its common javascript code has to be built before you can use it, like bundling the project in one single file to be loaded in the browser, compressing it, or pre-processing from related languages, for example, typescript. The building tool also may automate tests, create distributions, etc.
