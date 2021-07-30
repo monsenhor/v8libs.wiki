@@ -1,4 +1,4 @@
-# ES6 (2015) idiom syntax
+# ES6 idiom syntax (and beyond)
 
 The 6th edition, ECMAScript 6 (ES6) and later renamed ECMAScript 2015 was finalized in June 2015. This update adds significant new syntax for writing complex applications, including class declarations.
 
@@ -22,6 +22,15 @@ Other new features include iterators and **for...of** loops, Python-style genera
 ```
 
 The **let** keyword for local declarations, **const** keyword for constant local declarations, **binary data**, **typed arrays**, new collections (**maps**, **sets** and **WeakMap**), **promises**, number and math enhancements, reflection, proxies (metaprogramming for virtual objects and wrappers) and template literals for strings. The complete list is extensive. As the first "ECMAScript Harmony" specification, it is also known as "ES6 Harmony." 
+
+Next editions were published, until ES12, and future editions named ES.Next, introducing new features and idioms. 
+
+Since the publication of ES6 (2015), transpiling JavaScript has become very common. Transpilation is a source-to-source compilation in which newer versions of JavaScript are used, and a transpiler rewrites the source code so that it is supported by older browsers. Usually, transpilers transpile down to ES3 to maintain compatibility with all versions of browsers. The settings to transpiling to a specific version can be configured according to need. Transpiling adds an extra step to the build process and is sometimes done to avoid needing polyfills. Polyfills create new features for older environments that lack them. Polyfills do this at runtime in the interpreter, such as the user's browser or on the server. Instead, transpiling rewrites the ECMA code itself during the build phase of development before it reaches the interpreter. 
+
+
+***
+# ES6 and beyond sintax examples
+
 
 ## let
 
