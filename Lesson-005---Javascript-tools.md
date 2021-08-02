@@ -24,6 +24,10 @@ You may find several courses and documentation about Git in the web. We recommen
 
 [https://git-scm.com/doc](https://git-scm.com/doc)
 
+The V8 project and Google use a toolchain for Git, DepotTools:
+
+[DepotTools](https://dev.chromium.org/developers/how-tos/depottools)
+
 ## Scaffolding, Bootstraps, and Frameworks
 Agile, Extreme Programming(XP), and modern mindsets demand delivering a prototype quickly. It's really important to use frameworks and quick generators for your first prototype.
 
