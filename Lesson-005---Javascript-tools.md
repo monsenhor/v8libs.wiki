@@ -9,6 +9,16 @@ Beyond methodologies, language syntax, modeling, etc, the process of developing 
 1. . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
 1. . Many text editors have syntax highlighting support for JavaScript code.
 
+## SCM tools
+The most used SCM tool is Git nowadays.
+
+Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+
+Git is easy to learn and has a tiny footprint with lightning fast performance. It outclasses SCM tools like Subversion, CVS, Perforce, and ClearCase with features like cheap local branching, convenient staging areas, and multiple workflows.
+
+You may find several courses and documentation about Git in the web. We recommend the official documentation:
+
+[https://git-scm.com/doc](https://git-scm.com/doc)
 
 ## Scaffolding, Bootstraps, and Frameworks
 Agile, Extreme Programming(XP), and modern mindsets demand delivering a prototype quickly. It's really important to use frameworks and quick generators for your first prototype.
