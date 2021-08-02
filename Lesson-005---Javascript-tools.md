@@ -124,3 +124,8 @@ npm and yarn are also building tools. To use npm as a build tool, you’ll need 
   }
 }
 ```
+### Google Ninja
+
+V8 and Google Chromium projects use gn, see the link bellow for more info:
+
+[Google Ninja Quick Start](https://gn.googlesource.com/gn/+/HEAD/docs/quick_start.md)
