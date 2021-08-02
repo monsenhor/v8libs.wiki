@@ -9,6 +9,10 @@ Beyond methodologies, language syntax, modeling, etc, the process of developing 
 1. . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
 1. . Many text editors have syntax highlighting support for JavaScript code.
 
+The V8 Engine, beyond those, uses its own tools. See the link bellow to know more:
+
+[V8 Tools](https://v8.github.io/tools/head/)
+
 ## SCM tools
 The most used SCM tool is Git nowadays.
 
