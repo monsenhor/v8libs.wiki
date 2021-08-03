@@ -1,4 +1,4 @@
-= The HTTP POST Method
+# The HTTP POST Method
 
 As we saw in the previous lesson __Client-Server Model__, The HTTP Protocol can use a POST method to transmit data from the client to the server.
 
@@ -8,8 +8,7 @@ It still uses the Common Gateway Interface protocol (CGI), being possible for th
 
 The POST method must be defined in the HTML form tag. Bellow the file __index.html__:
 
-[source, html]
-----
+```html
 <html>
 <head>
 <title>My first Form</title>
@@ -25,14 +24,13 @@ The POST method must be defined in the HTML form tag. Bellow the file __index.ht
 </form>
 </body>
 </html>
-----
+```
 
 In this example we need to create two routes, so the server will present the HTML code above in the root address and process the data after the user fills the form, serving the address __process_form__.
 
 Bellow the file __server.js__:
 
-[source, javascript]
-----
+```javascript
 const http = require('http')
 const qs = require('querystring')
 const fs = require('fs')
@@ -64,17 +62,16 @@ http.createServer(function (req, res) {
     })
   }
 }).listen(PORT);
----- 
+``` 
 
 Note that we needed to use 3 core libraries: __http_, to implement the server, __querystring__, to process the variables, and __fs__ to load and stream the file __index.html__. 
 
 The server can be started in the same way:
 
-[source, bash]
-----
+```bash
 $ node server.js
-----
+```
 
-Now open the URL http://127.0.0.1:3000, and fill the form.
+Now open the URL [http://127.0.0.1:3000](http://127.0.0.1:3000), and fill the form.
 
-This example can be seen at https://github.com/monsenhor/v8libs/tree/main/post_request[post request example]
+This example can be seen at [post request example](https://github.com/monsenhor/v8libs/tree/main/post_request)
