@@ -48,12 +48,12 @@ JIT compilation is a combination of the two traditional approaches to translatio
 
 ### References:
 
-https://en.wikipedia.org/wiki/Turing_machine
-https://github.com/chadpalmer2/javascript_turing_machine
-https://en.wikipedia.org/wiki/Assembly_language
-http://www.softwarepreservation.org/projects/FORTRAN/
-https://ntrs.nasa.gov/api/citations/19700015983/downloads/19700015983.pdf
-https://en.wikipedia.org/wiki/ALGOL
-https://en.wikipedia.org/wiki/B_(programming_language)
-https://en.wikipedia.org/wiki/Just-in-time_compilation
+* https://en.wikipedia.org/wiki/Turing_machine
+* https://github.com/chadpalmer2/javascript_turing_machine
+* https://en.wikipedia.org/wiki/Assembly_language
+* http://www.softwarepreservation.org/projects/FORTRAN/
+* https://ntrs.nasa.gov/api/citations/19700015983/downloads/19700015983.pdf
+* https://en.wikipedia.org/wiki/ALGOL
+* https://en.wikipedia.org/wiki/B_(programming_language)
+* https://en.wikipedia.org/wiki/Just-in-time_compilation
 
