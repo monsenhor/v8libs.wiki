@@ -2,12 +2,12 @@
 
 Beyond methodologies, language syntax, modeling, etc, the process of developing a piece of software demands the use of tools, specifically used to secure, automate, and facilitate code writing, linting, profiling, and assure coding best practices.
 
-1. . Agile demands having a functional product in less than 2 weeks. Use a prototype, bootstrapped in some framework. 
-1. . Maintaining repositories and project versions with a Source Code Management like Git.
-1. . Every major web browser has built-in web development tools, including a JavaScript debugger.
-1. . Static program analysis tools, such as ESLint, JSHint, and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
-1. . Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
-1. . Many text editors have syntax highlighting support for JavaScript code.
+1. Agile demands having a functional product in less than 2 weeks. Use a prototype, bootstrapped in some framework. 
+1. Maintaining repositories and project versions with a Source Code Management like Git.
+1. Every major web browser has built-in web development tools, including a JavaScript debugger.
+1. Static program analysis tools, such as ESLint, JSHint, and JSLint, scan JavaScript code for conformance to a set of standards and guidelines.
+1. Some browsers have built-in profilers. Stand-alone profiling libraries have also been created, such as benchmark.js and jsbench.
+1. Many text editors have syntax highlighting support for JavaScript code.
 
 The V8 Engine, beyond those, uses its own tools. See the link bellow to know more:
 
