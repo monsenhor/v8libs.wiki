@@ -38,8 +38,8 @@ See the **Tests** section below for the test implementation.
 The first algorithm that we can think of is a recursive approach, as the problem is defined as a recursive operation.
 
 ```pseudocode
-if the number is 1 returns 0
-else if the number is 2 returns 1
+if the number is 0 returns 0
+else if the number is 1 returns 1
 else returns the sum of the last 2 numbers
 ```
 
@@ -48,9 +48,8 @@ As the command _return_ finishes the function, we don't need to use _elses_.
 Create the file fibonacci.js
 ```javascript
 const fibonacci = (n) => {
-    if (n === 1) return 0;
-    if (n === 2) return 1;
-    if (n > 2) return fibonacci(n-1) + fibonacci(n-2);
+    if (n <= 1) return n;
+    if (n > 1) return fibonacci(n-1) + fibonacci(n-2);
 };
 
 module.exports = fibonacci;
@@ -81,14 +80,13 @@ In this case, we will use 3 auxiliary variables to store the current Fibonacci n
 
 ```javascript
 const fibonacci = (n) => {
-    if (n < 1) throw "n must be greater than 1"; 
-    if (n === 1) return 0;  // by definition
-    if (n === 2) return 1;  // by definition
-    // Well, n > 2, We must loop for all numbers from 3 to n
+    if (n === 0) return 0;  // by definition
+    if (n === 1) return 1;  // by definition
+    // Well, n > 1, We must loop for all numbers from 3 to n
     let last  = 1;          // store the last fibo
     let penul = 0;          // store the penul fibo
     let fibo;               // we will calculate it now
-    for (let i = 3; i <= n; i++){
+    for (let i = 2; i < n; i++){
         fibo = last+penul;  // fibonacci is the sum of the last 2 numbers
         penul = last;       // reset aux var
         last = fibo;        // reset aux var
@@ -122,7 +120,7 @@ const assert = require('assert');
 const fibonacci = require('./fibonacci.js');
 
 var a;                 // Define the var a as an array
-var begin = 1;         // First number
+var begin = 0;         // First number
 var max = 300;         // Define the range from begin to max
 
 for (let i=begin; i<=max; i++) {   //Loop for all numbers in range
@@ -132,7 +130,6 @@ for (let i=begin; i<=max; i++) {   //Loop for all numbers in range
 
 // The Binet's formula
 const fibonacci_binet = function (num) {
-  num --;
   let goldenRatio = 1.618034;
   let fibo = (Math.pow(goldenRatio, num) - Math.pow((1 - goldenRatio), num)) / Math.sqrt(5);
   return Math.trunc(fibo);
@@ -148,40 +145,40 @@ const assert = require('assert');
 const fibonacci = require('./fibonacci.js');
 
 var a;                 // Define the var a as an array
-var begin = 1;         // First number
+var begin = 0;         // First number
 var max = 10;          // Define the range from begin to max
 
 for (let i=begin; i<=max; i++) {   //Loop for all numbers in range
     a = fibonacci(i); 
     switch(i) {
-        case 1:
+        case 0:
           assert(a === 0, "Not a correct value for "+i+": "+a);
+          break;
+        case 1:
+          assert(a === 1, "Not a correct value for "+i+": "+a);
           break;
         case 2:
           assert(a === 1, "Not a correct value for "+i+": "+a);
           break;
         case 3:
-          assert(a === 1, "Not a correct value for "+i+": "+a);
-          break;
-        case 4:
           assert(a === 2, "Not a correct value for "+i+": "+a);
           break;
-        case 5:
+        case 4:
           assert(a === 3, "Not a correct value for "+i+": "+a);
           break;
-        case 6:
+        case 5:
           assert(a === 5, "Not a correct value for "+i+": "+a);
           break;
-        case 7:
+        case 6:
           assert(a === 8, "Not a correct value for "+i+": "+a);
           break;
-        case 8:
+        case 7:
           assert(a === 13, "Not a correct value for "+i+": "+a);
           break;
-        case 9:
+        case 8:
           assert(a === 21, "Not a correct value for "+i+": "+a);
           break;
-        case 10:
+        case 9:
           assert(a === 34, "Not a correct value for "+i+": "+a);
           break;
         default:
