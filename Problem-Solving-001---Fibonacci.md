@@ -82,11 +82,11 @@ In this case, we will use 3 auxiliary variables to store the current Fibonacci n
 const fibonacci = (n) => {
     if (n === 0) return 0;  // by definition
     if (n === 1) return 1;  // by definition
-    // Well, n > 1, We must loop for all numbers from 3 to n
+    // Well, n > 1, We must loop for all numbers from 2 to n
     let last  = 1;          // store the last fibo
     let penul = 0;          // store the penul fibo
     let fibo;               // we will calculate it now
-    for (let i = 2; i < n; i++){
+    for (let i = 2; i <= n; i++){
         fibo = last+penul;  // fibonacci is the sum of the last 2 numbers
         penul = last;       // reset aux var
         last = fibo;        // reset aux var
