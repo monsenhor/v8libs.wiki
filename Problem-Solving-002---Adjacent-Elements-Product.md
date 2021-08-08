@@ -61,7 +61,7 @@ function adjacentElementsProduct(inputArray) {
 ```
 We used the idiom __()=>{}__ instead of __function(){}__ to define the callback function.
 
-We used the variables __last__, with the last element read from __inputArray__; and __workArray__, a sliced copy of __inputArray__ without the first element. The variables __product__ and __input__ are parameters for the callback function, respectively, the last result returned and the current element of __workArray__. The first value of __product__ is defined after the callback function, as __ the multiplication of the first 2 elements from __inputArray__. Note that the __reduce__ method is not a loop. 
+We used the variables __last__, with the last element read from __inputArray__; and __workArray__, a sliced copy of __inputArray__ without the first element. The variables __product__ and __input__ are parameters for the callback function, respectively, the last result returned and the current element of __workArray__. The first value of __product__ is defined after the callback function, as the multiplication of the first 2 elements from __inputArray__. Note that the __reduce__ method is not a loop. 
 
 The parameters of reduce method in this solution are: 
 
@@ -73,16 +73,16 @@ Again, the method __Math.max()__ returns the bigger value of a list of 2 terms.
 
 ## Using a map
 
-Other solution could be taking all possible multiplication in an array map, choosing the bigger, using a map.
+Another solution could be taking all possible multiplication in an array map, choosing the bigger one.
 
 ```javascript
 function adjacentElementsProduct(arr) {
     return Math.max(...arr.slice(1).map((x,i)=>[x*arr[i]]))
 }
 ```
-This code may appear intriguing or obscure, so we have to separate it in parts to understand what happens here:
+This code may appear intriguing or obscure, so we have to separate it into parts to understand what happens here:
 
-Here the method __Math.max()__ returns the bigger element of a list.
+The method __Math.max()__ returns the bigger element of a list.
 
 The array is referred to as a list, using the idiom __(...array)__, named __spread__ operator.
 
