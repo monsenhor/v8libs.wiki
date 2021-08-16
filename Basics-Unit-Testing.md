@@ -25,7 +25,7 @@ assert ( operation(params_1) === result_1, "Passed with param_1");
 assert ( operation(params_2) === result_2, "Passed with param_2");
 ```
 4. Write the code implementing some algorithm that solves the problem.
-```
+```javascript
 function operation(params) {
     // write the algorithm
     // it is an empty template
