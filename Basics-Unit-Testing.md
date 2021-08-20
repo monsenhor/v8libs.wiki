@@ -52,9 +52,32 @@ This project (Else, for Electromagnetic Sensor) is hosted on another repo and ca
 
 ## Backlog
 
+The heart of an Agile mindset project relies on the Backlog. The Product Owner, by definition, should be responsible to create and maintain an effective and complete Backlog, with a good level of details, balanced complexity, focusing on the valuable features, and reducing work. It's the team's (Business Analyst, Scrum Master, Developers, etc) duty to deal with the Product Owner to adapt and fix the Backlog to the very situation of the environment, market, and competencies.
+
+It's somewhat important to split the backlog into parts, related to the __Product__, the __Release__, and the __Sprint__:
+
+* __The Top 10__: What will be made in the next Sprint, the around 10 most simple and valuable items.
+* __The Next Release__: What shall be present in the next release, the MVP (minimum valuable/viable product).
+* __The Subsequent Release__: What will be postponed to another moment.
+* __The Rest__: The less important, time-consuming, or complex items, maybe never will be implemented.
+
 ## Functionalities to implement (most valuable first)
+
+The work, beyond talks, inceptions, hands-off jobs, and planning will fall into designing and coding. Hands-on on valuable implementation.
+The timebox defined for the Next Sprint, typically 2 weeks, must be enough to implement all items defined. It's a common situation these functionalities change importance in the middle of a Sprint. Such a situation will impact dramatically the work and must be balanced by the team, as some other less important items need to be removed from the Sprint.
+
+Each functionality needs to be defined clearly as a requirement, with mockups, drafts, and sample values, if possible.
 
 ## Interfaces
 
+Each functionality must be reduced to a simple code interface, able to be tested. It includes User Interface items, async behaviors, calc functions, and even external resources, eventually mocked up for test purposes.
+
 ## Tests
 
+All defined, it's time to choose the best Unit Test Kit and write the very tests. The goal for a test in this phase is only to assure the functionality exists and perform appropriately in the case defined by the requirement. The goal here is to assure the value. 
+
+Now coding. Create a code, as simple as possible, to pass the test. Use __Design Patterns__ where you can. It's a good practice to have tests to assure the code quality, and code security as well. When creating the code, extra tests, the _development tests_ must be made, and possibly some will be incorporated in the test suite for the final product. 
+
+Good test kits like __Jest__, __Testing Library__, __Mocha__, and lint tools like __ESlint__ and __JSHint__ must be used. Don't forget to use code coverage tools like __Istambul__, __codecov__, and performance / debugging tools like __jsbin__, __node --prof__, __firebug__, and dev tools, present in almost every browser.
+
+You don't need to be an Artist, but work hard to be at least a good Engineer! Enjoy!
