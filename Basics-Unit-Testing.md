@@ -46,9 +46,9 @@ Based on the [State of JavaScript](https://stateofjs.com) research, **Jest**, **
 
 We will focus this lesson on __Jest__, used by numerous professionals, and with great satisfaction indices.
 
-To simplify our study we will focus on a simple app that receives data series from an electrical sensor and traces curves on this data.
+To simplify our study you may focus on a simple app that receives data series from an electrical sensor and traces curves on this data.
 
-This project (Else, for Electromagnetic Sensor) is hosted on another repo and can be seen [here - To Be Done](https://github.com/monsenhor/else)
+This project (Else, for Electromagnetic Sensor) is hosted on another repo and can be seen [here](https://github.com/monsenhor/else).
 
 ## Backlog
 
