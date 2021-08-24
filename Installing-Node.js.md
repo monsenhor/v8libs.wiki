@@ -1,62 +1,52 @@
-# Installing and Running Javascript
+# Installing and Running Node
 
-For this lesson we will use the Web Browser to run our first programs. Our browser of choice shall be Chrome, as it uses the V8 engine. As a good option, we recommend use Firefox that uses the SpiderMonkey engine. Both are capable of precessing the latest version of ECMAScript. 
+JavaScript originally runs in a Web Browser like Chrome, as it uses the V8 engine. As a good option, we recommend using Firefox, based on the SpiderMonkey engine. Both are capable to process the current version of ECMAScript. 
 
-In the next lessons, we will use Node.js to run standalone programs.
-You will need to install npm, a package manager, and the http-server npm module. 
+Currently, JavaScript is a general-purpose computer language, able to run on servers, and to develop apps for any device, Desktop, and IoT. Node.js runs standalone programs.
+
+## Node version
+
+The best way to install and control the Node version in your machine and be able to choose what to use on each project is using the __nvm__ tool. Use the setup below to have it:
+
+To install or update __nvm__, you should run the install script. To do that, you may either download and run the script manually, or use the following cURL or Wget command:
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+```
+```bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+```
+
+
+Running either of the above commands downloads a script and runs it. The script clones the nvm repository to `~/.nvm`, and attempts to add the source lines from the snippet below to the correct profile file (`~/.bash_profile, ~/.zshrc, ~/.profile, or ~/.bashrc`).
+
+```bash
+export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+```
+Note: nvm also supports Windows in some cases. It should work through WSL (Windows Subsystem for Linux) depending on the version of WSL. It should also work with GitBash (MSYS) or Cygwin. Otherwise, for Windows, a few alternatives exist, which are neither supported nor developed by us:
+* nvm-windows
+* nodist
+* nvs
+
+## Libraries and Packages: npm
+
+Always when working with Node, you will need to install libraries and packages, locally or globally. Use __npm__, a package manager.
+
+### Debian based Linux
 
 In a Debian box installing Node.js can be done with apt
 
 ```bash
 $ apt install -y nodejs
 $ apt install -y npm
-$ npm install -g http-server 
 ```
+### Windows, Mac, etc
 
 If you use Windows, macOS or other Linux distributions visit the download page below:
 
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
-## Hello World
+## Other tools
 
-The first program we will try is the famous Hello World. Javascript code can be embedded in HTML, using the <script> tag.
-
-
-Create a directory under your workspace named "Hello". Create the file index.html on this directory: 
-
-```bash
-$ mkdir Hello
-$ cd Hello
-$ gedit index.html
-```
-
-```html
-<html>
-<head><title>My first app</title></head>
-<body>
-<script>
-document.write ("Hello World!");
-</script>
-</body>
-</html>
-```
-
-See that the javascript code is placed between the script tags. Note the command document.write() accepts a text string and writes it in the current page.
-
-If you try to load this file in the browser you will see the javascript will not run. Javascript codes only run if the HTML file is served via HTTP.
-
-You may use any HTTP server you want, like Apache, NGINX, or another one.
-For this lesson, we will use the simple node http-server. Go to the Hello directory and run the node server. Now you will be able to work on your script codes. 
- 
-```bash
-$ http-server
-```
-
-Open your browser to navigate to your page served by Node.js.
-
-## Video
-
-This is a video showing how to do it. Enjoy!
-
-[https://github.com/monsenhor/v8libs/blob/main/videos/hello.mp4](https://github.com/monsenhor/v8libs/blob/main/videos/hello.mp4)
-
+In the Node workbench, it's always necessary other tools, like source code managers, unit test frameworks, building tools, lint tools, profilers, bootstraps, and frameworks for back-end and front-end. See the next chapters to learn more.
