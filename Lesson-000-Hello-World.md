@@ -1,7 +1,22 @@
-## Hello World
+# Hello World
 
 The first program we will try is the famous Hello World. Javascript code can be embedded in HTML, using the <script> tag.
 
+## Installing and Running Javascript
+
+For this lesson, we will use the Web Browser to run our first programs. Our browser of choice shall be Chrome, as it uses the V8 engine. As a good option, we recommend using Firefox that uses the SpiderMonkey engine. Both are capable of processing the latest version of ECMAScript.
+
+In the next lessons, we will use Node.js to run standalone programs. You will need to install npm, a package manager, and the http-server npm module.
+
+In a Debian box installing Node.js can be done with apt
+
+$ apt install -y nodejs
+$ apt install -y npm
+$ npm install -g http-server 
+
+If you use Windows, macOS or other Linux distributions visit the download page below:
+
+https://nodejs.org/en/download/
 
 Create a directory under your workspace named "Hello". Create the file index.html on this directory: 
 
